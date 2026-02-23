@@ -1,0 +1,10 @@
+.task-form-container {
+    display: none; /* Hide the task form by default */
+    opacity: 0; /* Start with opacity 0 for fade-in effect */
+    transition: opacity 0.3s ease-in-out; /* Add transition for opacity change */
+  }
+  
+.show-form {
+    display: block; /* Show the task form */
+    opacity: 1; /* Fade in the task form */
+  }
